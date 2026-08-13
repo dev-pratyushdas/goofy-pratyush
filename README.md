@@ -30,7 +30,14 @@ print(goofy_pratyush.roast())
 print(goofy_pratyush.aura())
 print(goofy_pratyush.compliment())
 
+## 🧪 Quick Example
 
+```python
+import goofy_pratyush
+
+print(goofy_pratyush.roast())
+print(goofy_pratyush.aura())
+print(goofy_pratyush.compliment())
 
 
 
